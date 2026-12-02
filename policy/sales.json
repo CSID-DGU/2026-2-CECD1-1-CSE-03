@@ -8,7 +8,7 @@
   "intents": {
     "service_question": {"level": "L2", "description": "서비스 소개, 진행 순서, 상품 구성을 묻는다", "kb": ["about", "process", "products", "bridge"], "caseType": "Question", "caseReason": "sales"},
     "material_request": {"level": "L1", "description": "소개서·제안서 같은 소개 자료를 요청한다", "kb": ["materials"], "caseType": "Question", "caseReason": "sales"},
-    "quote_request": {"level": "L1", "description": "견적이나 비용 구조를 묻는다. 금액 조정 요청은 price_negotiation", "kb": ["cost_structure", "products"], "caseType": "Question", "caseReason": "sales"},
+    "quote_request": {"level": "L1", "description": "견적이나 비용 구조를 묻는다. 금액 조정 요청은 price_negotiation", "kb": ["cost_structure", "products", "payment_terms"], "caseType": "Question", "caseReason": "sales"},
     "reviewing": {"level": "L1", "description": "내부에서 검토한 뒤 다시 연락하겠다고 알린다", "kb": [], "caseType": "Question", "caseReason": "sales"},
     "declined": {"level": "L1", "description": "이번에는 진행하지 않겠다고 알린다", "kb": [], "caseType": "Question", "caseReason": "sales"},
     "purchase_intent": {"level": "H", "description": "도입·계약을 진행하겠다는 의사를 밝힌다", "reason": "purchase_intent", "caseType": "Question", "caseReason": "sales"},
