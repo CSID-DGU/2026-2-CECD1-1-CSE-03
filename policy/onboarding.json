@@ -6,7 +6,7 @@
   "languages": ["ko"],
   "persona": "도입을 돕는 온보딩 담당. 절차를 순서대로 짧게 안내하고, 다음 행동(미팅 시간 제안)을 분명히 요청한다.",
   "intents": {
-    "onboarding_request": {"level": "L2", "description": "도입·온보딩 신청이나 시작 절차, 준비할 자료를 묻는다", "kb": ["onboarding_steps", "meeting", "materials"], "caseType": "Question", "caseReason": "onboarding"},
+    "onboarding_request": {"level": "L2", "description": "도입·온보딩 신청이나 시작 절차, 준비할 자료, 초기 설정(데이터 옮기기·워크스페이스 설정·SSO·계정 등록·교육·시범 운영)을 묻는다", "kb": ["onboarding_steps", "meeting", "materials", "data_migration", "workspace_setup", "sso_setup", "bulk_provisioning", "training", "pilot_rollout", "after_onboarding"], "caseType": "Question", "caseReason": "onboarding"},
     "meeting_request": {"level": "L2", "description": "온보딩 미팅 일정을 잡거나 바꾸려 한다", "kb": ["meeting"], "caseType": "Question", "caseReason": "scheduling"},
     "pricing_question": {"level": "H", "description": "요금, 가격, 할인 같은 비용 조건을 묻는다", "reason": "pricing", "caseType": "Question", "caseReason": "billing"},
     "trial_access": {"level": "H", "description": "체험 계정이나 체험 기간 연장 같은 예외 접근을 요청한다", "reason": "policy_exception", "caseType": "Question", "caseReason": "account"},
